@@ -1,4 +1,4 @@
-## ⚙️ 주요 명령어(RPGCORE)
+## 주요 명령어(RPGCORE)
 
 | 명령어 | 설명 |
 |--------|------|
@@ -7,7 +7,7 @@
 | `/rpgcore give [Player] [Amount]` | 스탯포인트 지급 |
 | `/rpgcore reset [Player]` | 플레이어 스탯 완전히 초기화 |
 
-## ⚙️ 주요 명령어(RPGITEM)
+## 주요 명령어(RPGITEM)
 
 | 명령어 | 설명 |
 |--------|------|
