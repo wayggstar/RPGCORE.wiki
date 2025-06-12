@@ -3,3 +3,4 @@
 
 ## Commands
 - [RPGCORE](https://github.com/wayggstar/RPGCORE/wiki/Commands#%EC%A3%BC%EC%9A%94-%EB%AA%85%EB%A0%B9%EC%96%B4rpgcore)
+- [RPGITEM](https://github.com/wayggstar/RPGCORE/wiki/Commands#%EC%A3%BC%EC%9A%94-%EB%AA%85%EB%A0%B9%EC%96%B4rpgitem)
