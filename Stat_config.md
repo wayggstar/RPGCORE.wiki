@@ -2,7 +2,7 @@
 - Example: 
 ```yaml
 stats:
-  attack-damage:
+  attack-damage: # <---- stat_id
     display: "공격력"
     icon: "IRON_SWORD"
     description:
@@ -11,7 +11,7 @@ stats:
     per-point:
       attack-damage: 1.0
 
-  move-speed-per:
+  move-speed-per: # <---- stat_id
     display: "이동 속도"
     icon: "FEATHER"
     description:
@@ -20,3 +20,9 @@ stats:
     per-point:
       move-speed-per: 0.5
 ````
+| 섹션 | 설명 |타입|
+|--------|------|-----|
+| `display` | 스탯이 GUI에서 표시될 이름 |String|
+| `icon` | 스탯의 아이콘|Material|
+| `description` | 로어에 들어갈 설명 |String|
+| `per-point` | 스탯 1당 증가량 | [Effects](_)|
