@@ -9,3 +9,6 @@
 - [config.yml](https://github.com/wayggstar/RPGCORE/wiki/Config(RPGCORE)#configyml)
 - [stat_definition.yml](https://github.com/wayggstar/RPGCORE/wiki/Stat_config)
 - [stat_gui.yml](https://github.com/wayggstar/RPGCORE/wiki/Stat_GUI)
+
+## Additional Information
+- [Effecs](https://github.com/wayggstar/RPGCORE/wiki/Effects#effects)
