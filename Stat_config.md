@@ -25,4 +25,4 @@ stats:
 | `display` | 스탯이 GUI에서 표시될 이름 |String|
 | `icon` | 스탯의 아이콘|Material|
 | `description` | 로어에 들어갈 설명 |String|
-| `per-point` | 스탯 1당 증가량 | [Effects](_)|
+| `per-point` | 스탯 1당 증가량 | [Effects](https://github.com/wayggstar/RPGCORE/wiki/Effects#effects)|
